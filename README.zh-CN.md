@@ -40,7 +40,7 @@ uv run moneytrees \
 | 命令 | 用途 |
 | --- | --- |
 | `moneytrees` | 按配置运行回测。 |
-| `moneytrees-tushare` | 已弃用的兼容命令，用于下载 TuShare 日频数据。优先使用 `quant-market-data-platform` 发布的资产。 |
+| `moneytrees-tushare` | 已弃用的兼容命令，用于下载日频数据。优先使用 `quant-market-data-platform` 发布的资产。 |
 | `moneytrees-factor-store` | 本地生成 Alpha158/360 因子仓库。 |
 | `moneytrees-alpha101-191-python` | 使用纯 Python 横截面引擎生成 Alpha101/191。 |
 | `moneytrees-dolphindb-alphas` | 通过外部 DolphinDB 流程生成 Alpha101/191。 |
@@ -102,4 +102,4 @@ tests/           单元测试、CLI 冒烟测试和数据源测试
 - 输入支持 Parquet 和可信 pickle，推荐使用 `date, ticker` Parquet。
 - Alpha101/191 可通过纯 Python 本地生成或外部 DolphinDB 生成。正式研究前应核对两者语义，详见上述生成指南。
 - DolphinDB、TuShare、XGBoost 和 Optuna 均为可选依赖。使用标准面板回测不要求全部安装。
-- TuShare 派生标签存在上游数据治理限制，包括历史 ST 状态、历史行业、退市样本和幸存者偏差。详见 [`docs/data-contract.zh-CN.md`](docs/data-contract.zh-CN.md)。
+- 基于旧版行情接口生成的标签存在上游数据治理限制，包括历史 ST 状态、历史行业、退市样本和幸存者偏差。详见 [`docs/data-contract.zh-CN.md`](docs/data-contract.zh-CN.md)。

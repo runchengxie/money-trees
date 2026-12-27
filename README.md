@@ -40,7 +40,7 @@ For larger studies, the factor store avoids maintaining a single persistently wi
 | Command | Purpose |
 | --- | --- |
 | `moneytrees` | Run a configured backtest. |
-| `moneytrees-tushare` | Deprecated compatibility command for downloading daily TuShare data. Prefer published assets from `quant-market-data-platform`. |
+| `moneytrees-tushare` | Deprecated compatibility command for downloading daily market data. Prefer published assets from `quant-market-data-platform`. |
 | `moneytrees-factor-store` | Generate local Alpha158/360 factor stores. |
 | `moneytrees-alpha101-191-python` | Generate Alpha101/191 with the pure-Python cross-sectional engine. |
 | `moneytrees-dolphindb-alphas` | Generate Alpha101/191 through the external DolphinDB path. |
@@ -102,4 +102,4 @@ tests/           Unit, CLI smoke, and data-source tests
 - Inputs support parquet and trusted pickle; `date, ticker` parquet is preferred.
 - Alpha101/191 can be generated locally in pure Python or externally through DolphinDB. Compare the semantics before formal research; see the generation guides above.
 - DolphinDB, TuShare, XGBoost, and Optuna are optional dependencies. A standard panel backtest does not require them all.
-- TuShare-derived labels have upstream data-governance limits, including historical ST status, industry history, delisting cases, and survivorship bias. See [`docs/data-contract.md`](docs/data-contract.md).
+- Labels derived from the legacy market feed have upstream data-governance limits, including historical ST status, industry history, delisting cases, and survivorship bias. See [`docs/data-contract.md`](docs/data-contract.md).
