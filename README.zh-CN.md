@@ -2,6 +2,8 @@
 
 [English page](README.md)
 
+本仓只维护一份[代码与算法待办](docs/maintenance.zh-CN.md)，因子计算的改动也记在这里。组合假设交给负责验证的研究项目。每次发布另按审计要求核对。
+
 Money Trees 是面向 A 股经典 Alpha 因子计算、验证和研究证据生产的工具，覆盖 Alpha101、Alpha191、Alpha158 和 Alpha360，共 810 个因子。项目提供因子生成入口、列级目录、因子仓库和基础评估。完整组合构建、风险分析、执行模拟和回测任务由 `quant-platform` 与 `quant-backtest-runtime` 负责。
 
 发行包和文档名称为 `money-trees`，Python import 包名保留为 `moneytree`。新工作流优先使用 `moneytrees*` 命令，旧的 `moneytree*` 别名继续兼容。
