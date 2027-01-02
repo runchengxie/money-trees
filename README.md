@@ -2,6 +2,8 @@
 
 [Chinese version](README.zh-CN.md)
 
+Use the [engineering and algorithm backlog](docs/maintenance.md) for all project tasks, including changes to factor calculations. Send portfolio hypotheses to the research project that owns the test. The publication audit applies to each release.
+
 Money Trees is an A-share classic-alpha toolkit for factor computation, validation, and research-evidence production. It covers Alpha101, Alpha191, Alpha158, and Alpha360, with 810 factors in total. The project provides factor-generation entry points, a column-level catalog, a factor store, and baseline evaluation. Full portfolio construction, risk analysis, execution simulation, and backtest jobs belong to `quant-platform` and `quant-backtest-runtime`.
 
 The distribution and documentation name is `money-trees`; the Python import package remains `moneytree`. Prefer the `moneytrees*` command names in new workflows. The older `moneytree*` aliases remain available for compatibility.
