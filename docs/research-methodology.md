@@ -21,7 +21,7 @@ With overlapping labels, ordinary random cross-validation can leak test-label in
 
 Average IC or cumulative return is not sufficient evidence. Formal reports should include block bootstrap or another dependence-aware uncertainty estimate, effective sample size, maximum drawdown, VaR/CVaR, and cost sensitivity where possible. Without those diagnostics, `factor_evidence.v1` marks the corresponding sections `not_provided` and does not interpret missing diagnostics as a pass.
 
-The public Alpha evidence producer estimates uncertainty for mean daily RankIC with Newey–West HAC when the forward-return holding period is explicit. The lag is the holding period minus one trading day, missing dates retain their positions, and the interval uses a two-sided standard-normal reference. Across the declared factor family, Benjamini–Yekutieli is the primary false-discovery adjustment; unavailable tests remain in the denominator and do not receive q-values. These tests concern predictive RankIC only and do not replace portfolio-level risk, cost, or execution analysis.
+See [public snapshots](public-factor-evidence.md) for daily RankIC intervals and family-wide corrections. These tests cannot establish portfolio profitability after costs.
 
 ## Residuals and publication
 
